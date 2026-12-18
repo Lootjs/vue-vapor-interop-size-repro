@@ -1,0 +1,17 @@
+{
+  "name": "vue-vapor-interop-size-repro",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "measure": "node scripts/measure.mjs",
+    "measure:patched": "node scripts/measure.mjs --all-patch-steps"
+  },
+  "dependencies": {
+    "vue": "3.6.0-rc.20"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "6.0.8",
+    "vite": "8.1.5"
+  }
+}
